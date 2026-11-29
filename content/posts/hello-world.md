@@ -17,6 +17,8 @@ Najwyższa pora, żeby paladyni z magicznych krain nosili tęczę na tarczach, a
 
 Smoki i gołe baby na okładkach książek fantasy nie kojarzą się specjalnie wywrotowo i woke. Jednak nic nie jest w stanie powstrzymać zalewu lewactwa i tęczowej zarazy, które powoli kolonizują tawerny fantastyki i kosmiczne bary sci-fi. Rynek nie znosi próżni i na potrzebę musi być odpowiedź. Tak zrodził się LEWAKON. Z in vitro.
 
+<!--more-->
+
 No dobra, nie oszukujmy się – światy wyobraźni od dawna były zainfekowane lewakizmem, zmuszały ludzi do wyobrażenia sobie rzeczy niewyobrażalnych: równości społecznej, niebinarnych płci, farmy, na której farmerzy to zwierzęta (i jest to krytyka kapitalizmu, choć wszyscy myślą, że komunizmu). Co znaleźliśmy i znajdujemy w tych wyśnionych krainach? Marzenia, koszmary? Ucieczkę od rzeczywistości czy boleśnie prawdziwy komentarz do niej?
 
 Podczas tego pierwszego (prawdziwie!) lewicowego konwentu odwiedzimy różne miejsca. Zielone, solarpunkowe utopie, które dają odwagę, żeby wierzyć, że inna przyszłość jest możliwa. Stworzymy przestrzeń, żeby zastanowić się, jak mogłaby wyglądać i co musiało się wydarzyć, żeby się ziściła.

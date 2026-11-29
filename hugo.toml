@@ -6,38 +6,38 @@ fullWidthTheme = 'true'
 defaultContentLanguage = 'pl'
 
 [[menu.main]]
-  name = "Aktualności"
-  weight = 1
-  url  = "posts/"
+name = "Aktualności"
+weight = 1
+url = "posts/"
 [[menu.main]]
-  name = "Program"
-  weight = 2
-  url = "program/"
+name = "Program"
+weight = 2
+url = "program/"
 [[menu.main]]
-  name = "Goście"
-  weight = 3
-  url = "guests/"
+name = "Goście"
+weight = 3
+url = "goscie/"
 [[menu.main]]
-  name = "Kontakt"
-  weight = 4
-  url = "about/"
+name = "Kontakt"
+weight = 4
+url = "kontakt/"
 
 [pagination]
-  pagerSize = 20
+pagerSize = 20
 
 [params]
-  # author = "Lewakon"
-  # info = "9-10 IV 2027" 
-  avatarURL = "images/avatar.jpg"
-  # or use a Gravatar:
-  # gravatar = "you@example.com"
+# author = "Lewakon"
+# info = "9-10 IV 2027" 
+avatarURL = "images/avatar.jpg"
+# or use a Gravatar:
+# gravatar = "you@example.com"
 
-  dateFormat = ":date_long"
-  since = 2026
-  hideColorSchemeToggle = true
-  colorScheme = "dark"   # "auto", "light", "dark"
-  customCSS = ["css/custom.css"]
+dateFormat = ":date_long"
+since = 2026
+hideColorSchemeToggle = true
+colorScheme = "dark"           # "auto", "light", "dark"
+customCSS = ["css/custom.css"]
 
 [services]
 [services.rss]
-  limit = 20
+limit = 20
